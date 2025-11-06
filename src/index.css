@@ -1,0 +1,15 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+*{
+  box-sizing: border-box;
+  /* overflow-x: hidden; */
+  /* border: 2px solid; */
+}
+.banner{
+  background-image: url('https://www.azets.com/cdn-cgi/image/width=3840,format=auto,fit=cover/contentassets/556bc0a38de2410b815c016f0cab6719/hero-banner-azets-uk---national-insurance-error-identified-on-some-202425-self-assessment-returns.jpg');
+  background-size: cover;
+  background-position: top;
+  background-attachment: fixed;
+  width: 100%;
+  height: 450px;
+
+}
